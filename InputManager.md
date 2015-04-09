@@ -24,21 +24,21 @@ None
 | Access | Name | Description |
 |:------------- |:--------------|:-------|
 | Public Static | getInstance() | Gets the singleton instance of the InputManager. |
-| Public | registerWindow(HWND hWnd) | desc |
-| Public | handleKeyDownMessage(WPARAM wParam) | desc |
-| Public | handleKeyUpMessage(WPARAM wParam) | desc |
-| Public | handleMouseDownMessage(WPARAM wParam, int id) | desc |
-| Public | handleMouseUpMessage(WPARAM wParam, int id) | desc |
-| Public | handleMouseMoveMessage(LPARAM lParam) | desc |
-| Public | mouseButtonDown(int button) | desc |
-| Public | mouseButtonClicked(int button) | desc |
-| Public | mouseButtonReleased(int button) | desc |
-| Public | keyDown(Key k) | desc |
-| Public | keyPressed(Key k) | desc |
-| Public | keyReleased(Key k) | desc |
-| Public | getMousePos() | desc |
-| Public | getMouseScreenPos() | desc |
-| Public | getMouseDelta() | desc |
-| Public | update() | desc |
-| Public | lockMouse() | desc |
-| Public | unlockMouse()| desc |
+| Public | registerWindow(HWND hWnd) | Stores a reference to the current window. |
+| Public | handleKeyDownMessage(WPARAM wParam) | Handles a windows key down message. |
+| Public | handleKeyUpMessage(WPARAM wParam) | Handles a windows key up message. |
+| Public | handleMouseDownMessage(WPARAM wParam, int id) | Handles a windows mouse down message. |
+| Public | handleMouseUpMessage(WPARAM wParam, int id) | Handles a windows mouse up message. |
+| Public | handleMouseMoveMessage(LPARAM lParam) | Handles a windows mouse up message. |
+| Public | mouseButtonDown(int button) | Asks the mouse state if a given mouse button is down. |
+| Public | mouseButtonClicked(int button) | Asks the mouse state if a given mouse button has been clicked since the last update call. |
+| Public | mouseButtonReleased(int button) | Asks the mouse state if a give mouse state has been released since the last update call. |
+| Public | keyDown(Key k) | Asks the key state if a given key is down. |
+| Public | keyPressed(Key k) | Asks the key state if a given key has been pressed since the last update call. |
+| Public | keyReleased(Key k) | Asks the key state if a given key has been released since the last update call. |
+| Public | getMousePos() | Gets the current mouse position in client coordinates. |
+| Public | getMouseScreenPos() | Gets the current mouse position in screen coordinates. |
+| Public | getMouseDelta() | Gets the mouse delta since the last update call. |
+| Public | update() | Updates the mouse and key states. |
+| Public | lockMouse() | Locks the mouse to the center of the screen and hides the cursor. |
+| Public | unlockMouse()| Unlocks the mosue from the center of the sreen and shows the cursor. |
