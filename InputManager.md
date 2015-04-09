@@ -25,11 +25,20 @@ None
 |:------------- |:--------------|:-------|
 | Public Static | getInstance() | Gets the singleton instance of the InputManager. |
 | Public | registerWindow(HWND hWnd) | desc |
-| Public | name | desc |
-| Public | name | desc |
-| Public | name | desc |
-| Public | name | desc |
-| Public | name | desc |
-| Public | name | desc |
-| Public | name | desc |
-
+| Public | handleKeyDownMessage(WPARAM wParam) | desc |
+| Public | handleKeyUpMessage(WPARAM wParam) | desc |
+| Public | handleMouseDownMessage(WPARAM wParam, int id) | desc |
+| Public | handleMouseUpMessage(WPARAM wParam, int id) | desc |
+| Public | handleMouseMoveMessage(LPARAM lParam) | desc |
+| Public | mouseButtonDown(int button) | desc |
+| Public | mouseButtonClicked(int button) | desc |
+| Public | mouseButtonReleased(int button) | desc |
+| Public | keyDown(Key k) | desc |
+| Public | keyPressed(Key k) | desc |
+| Public | keyReleased(Key k) | desc |
+| Public | getMousePos() | desc |
+| Public | getMouseScreenPos() | desc |
+| Public | getMouseDelta() | desc |
+| Public | update() | desc |
+| Public | lockMouse() | desc |
+| Public | unlockMouse()| desc |
