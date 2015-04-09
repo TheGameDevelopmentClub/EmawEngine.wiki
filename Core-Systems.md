@@ -1,1 +1,1 @@
-This page will contain information on core systems.
+This page will contain information on the core systems.
