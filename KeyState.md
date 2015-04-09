@@ -21,12 +21,12 @@ None
 ###Methods###
 | Access | Name | Description |
 |:------------- |:--------------|:-------|
-| Public | handleKeyDownMessage(WPARAM wParam) | desc |
-| Public | handleKeyUpMessage(WPARAM wParam)| desc |
-| Public | update() | desc |
-| Public | keyDown(Key k) | desc |
-| Public | keyPressed(Key k) | desc |
-| Public | keyReleased(Key k) | desc |
+| Public | handleKeyDownMessage(WPARAM wParam) | Handles a windows key down message. |
+| Public | handleKeyUpMessage(WPARAM wParam)| Handles a windows key up message. |
+| Public | keyDown(Key k) | Returns true if the specified key is down.  |
+| Public | keyPressed(Key k) | Returns true if the key was up last update call, and down the current update call. |
+| Public | keyReleased(Key k) | Returns true if the key was down last update call, and up the current update call. |
+| Public | update() | Copies the current state into the old state. |
  
 
 ###Remarks###
