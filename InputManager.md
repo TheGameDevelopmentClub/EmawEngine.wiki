@@ -43,3 +43,6 @@ None
 | Public | update() | Updates the mouse and key states. |
 | Public | lockMouse() | Locks the mouse to the center of the screen and hides the cursor. |
 | Public | unlockMouse()| Unlocks the mosue from the center of the sreen and shows the cursor. |
+
+###Remarks###
+The input manager does not use any asynchronous calls to check key state, rather it handles windows messages to update it's own KeyState and MouseState objects.  In order for this to function properly, the window must be registered during initialization.  
