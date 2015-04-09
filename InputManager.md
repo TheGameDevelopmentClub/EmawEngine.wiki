@@ -9,7 +9,8 @@ None
 ###Constructors###
 | Access | Name | Description |
 |:------------- |:--------------|:-------|
-| Private      | InputManager() | Private singleton constructor |
+| Private | InputManager() | Private singleton constructor |
+| Private | ~InputManager() | Default desctructor. |
 
 ###Properties###
 | Access | Name | Description |
