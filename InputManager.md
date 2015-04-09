@@ -45,4 +45,8 @@ None
 | Public | unlockMouse()| Unlocks the mosue from the center of the sreen and shows the cursor. |
 
 ###Remarks###
-The input manager does not use any asynchronous calls to check key state, rather it handles windows messages to update it's own KeyState and MouseState objects.  In order for this to function properly, the window must be registered during initialization.  
+The input manager does not use any asynchronous calls to check key state, rather it handles windows messages to update it's own KeyState and MouseState objects.  In order for this to function properly, the window must be registered during initialization.
+
+See also:  
+[KeyState](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/KeyState)
+[MouseState](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/MouseState)
