@@ -1,1 +1,1 @@
-This page will contain information on human interface devices.
+Human interface devices deal with interfacing with the user.  Keyboard and Mouse state are currently handled here.
