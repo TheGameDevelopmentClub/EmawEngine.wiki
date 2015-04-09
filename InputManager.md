@@ -4,7 +4,7 @@ Singleton class that handles Windows messages and exposes the Keyboard and Mouse
 None
 
 ###Syntax###
-    InputManager* inputManager = InputManager::getInstance();
+    public ref class InputManager sealed
 
 ###Constructors###
 | Access | Name | Description |
