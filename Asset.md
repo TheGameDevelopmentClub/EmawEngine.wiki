@@ -29,10 +29,10 @@ This class is meant to be the base class for all types of Assets.  As of now, it
 
 See also:  
 [Resources](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Resources)  
-[AssetManager](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/AssetManager)
-[Font](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Font)
-[Model](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Model)
-[Music](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Music)
-[Shader](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Shader)
-[Sound](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Sound)
-[Texture](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Texture)
+[AssetManager](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/AssetManager)   
+[Font](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Font)   
+[Model](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Model)   
+[Music](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Music)   
+[Shader](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Shader)   
+[Sound](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Sound)   
+[Texture](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Texture)   
