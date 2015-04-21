@@ -9,10 +9,11 @@ SoundSource represent any object in the game world that can play the sound. It k
 ###Properties###
 | Access | Name | Description |
 |:------------- |:--------------|:-------|
-| None | | |
+| TDSFX* | sound | sound effect of the source of sound |
+| FMOD::Channel* | channel | 3D channel for playing the sound |
+| Position* | position | current position of the source of sound |
 
 ###Methods###
 | Access | Name | Description |
 |:------------- |:--------------|:-------|
-| Public Virtual | load | Pure virtual function that is intended to provide loading functionality to an Asset |
-| Public Virtual | unload | Pure virtual function that is intended to provide unloading functionality to an Asset |
+| Public | playSound | Method for playing the sound |
