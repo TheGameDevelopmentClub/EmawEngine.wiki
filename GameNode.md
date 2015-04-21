@@ -1,0 +1,34 @@
+Brief description of the class.
+
+###Inheritance Hierarchy###
+Inherits public SceneGraphNode
+
+###Syntax###
+    class GameNode
+
+###Constructors###
+| Access | Name | Description |
+|:------------- |:--------------|:-------|
+| Public | GameNode() | Default constructor |
+| Public | ~GameNode() | Default destructor |
+
+###Properties###
+| Access | Name | Description |
+|:------------- |:--------------|:-------|
+| Private | children | Vector of pointers to SceneGraphNodes. |
+| Private | gdi | Pointer to GraphicsDeviceInterface. |
+| Private | transform | Pointer to Transform object. |
+
+###Methods###
+| Access | Name | Description |
+|:------------- |:--------------|:------------|
+| Public | addChild(SceneGraphNode* child) | Adds child to the children vector. |
+| Public | render() | Render's the object the SceneGraphNode represents. |
+| Public | setGraphicsDeviceInterface(GraphicsDeviceInterface*) | Sets the gdi pointer to a GraphicsDeviceInterface. |
+| Public | update(D3DXMATRIX* otherTransform) | Updates the SceneGraphNode's Transform by applying the passed in transformation matrix |
+
+###Remarks###
+None.
+
+See also:  
+None.
