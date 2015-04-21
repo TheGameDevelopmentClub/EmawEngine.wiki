@@ -33,10 +33,14 @@ None
 | Public | resetScaleMatrix() | Sets the scale matrix and the transform matrix to the identity matrix. |
 | Public | resetTransformMatrix() | Sets the transform matrix to the identity matrix. |
 | Public | resetTranslateMatrix() | Sets the translation matrix and the transform matrix to the identity matrix. |
+| Public | rotateX(float angle) | Takes an angle in degrees and applies the rotation to the x rotation matrix. |
+| Public | rotateY(float angle) | Takes an angle in degrees and applies the rotation to the y rotation matrix. |
+| Public | rotateZ(float angle) | Takes an angle in degrees and applies the rotation to the z rotation matrix. |
+| Public | scale(float x, float y, float z) | Applies an x, y, and z scale to the scale matrix. |
+| Public | translate(float x, float y, float z) | Applies an x, y, and z translation to the translation matrix. |
 
 ###Remarks###
-Any additional remarks.  Things such as errors that may be thrown, known bugs, required dependencied.
+None
 
 See also:  
-[Page1](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/SamplePage)  
-[Page2](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/SamplePage)
+None
