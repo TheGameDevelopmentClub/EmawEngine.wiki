@@ -1,16 +1,13 @@
 Brief description of the class.
 
-###Inheritance Hierarchy###
-None
-
 ###Syntax###
-    class Name
+    public class WindowSize
 
 ###Constructors###
 | Access | Name | Description |
 |:------------- |:--------------|:-------|
-| Public | name | desc |
-| Private | ~name | desc |
+| Public | WindowSize | Public constructor. Sets defaults for the screen resolution and windowed state. |
+| Public | ~WindowSize | Default destructor. |
 
 ###Properties###
 | Access | Name | Description |
