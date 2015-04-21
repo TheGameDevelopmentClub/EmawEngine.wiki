@@ -1,4 +1,4 @@
-2D Vector class.  The bulk of this class contains operation overloads to simply vector math.
+2D Vector class.  The bulk of this class contains operation overloads to simplify vector math.
 
 ###Syntax###
     class Vector2  
@@ -34,3 +34,28 @@
 | operator*=(const Vector2& other) | Returns a new Vector that is the product of this vector and the other vector  |
 | operator*(const f32 val) | Returns a new Vector that is the product of this vector and our parameter |
 | operator*=(const f32 value) | Returns a new Vector that is the product of this vector and our parameter |
+| operator/(const Vector2& other) | Returns a new Vector that is the quotient of this vector and the other vector |
+| operator/=(const Vector2& other) | Returns a new Vector that is the quotient of this vector and the other vector  |
+| operator/(const f32 val) | Returns a new Vector that is the quotient of this vector and our parameter |
+| operator/=(const f32 value) | Returns a new Vector that is the quotient of this vector and our parameter |
+|operator<<(std::ostream& os, const Vector2& vector) | Prints out our vector (used for debugging purposes) | 
+
+###Functions###
+| Access | Name | Description |
+|:------------- |:--------------|:-------|
+| Public | DotProduct(const Vector2 vector) | Returns the Dot Product of this vector and another vector |
+| Public | Length | :8ball: Returns the Length of this vector | 
+| Public | Normalize | Normalizes the vector | 
+| Public | UnitX | Returns a vector only in the X direction | 
+| Public | UnitY | Returns a vector only in the Y direction | 
+| Public | Equals(Vector2 other, f32 tolerance) | Finds if this Vector and another Vector are equal (based upon a given tolerance) |
+
+
+###Remarks###
+Almost everything is tagged as 'inline' to increase the speed of our operations.
+
+See also:  
+[Math](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Math)  
+[MathCore](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/MathCore)  
+[Types](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Types)  
+[Vector3](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Vector3)
