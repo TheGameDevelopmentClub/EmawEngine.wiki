@@ -1,4 +1,4 @@
-Brief description of the class.
+A SceneGraphNode used to represent the root of the Scene Graph.
 
 ###Inheritance Hierarchy###
 Inherits public [SceneGraphNode](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/SceneGraphNode)
