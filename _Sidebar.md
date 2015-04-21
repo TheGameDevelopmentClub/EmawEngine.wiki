@@ -1,6 +1,6 @@
 [Audio Renderer](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Audio-Renderer)  
 [Core Systems](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Core-Systems)  
-[Debugging and Profiling](https://github.com/TheGameDevelopmentClub/EmawEngine/Debugging-and-Profiling)  
+[Debugging and Profiling](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Debugging-and-Profiling)  
 [Game](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Game)  
 [Graphics](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Graphics)  
 [Human Interface Devices](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Human-Interface-Devices)  
