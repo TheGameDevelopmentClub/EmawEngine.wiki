@@ -1,7 +1,7 @@
 Brief description of the class.
 
 ###Inheritance Hierarchy###
-Inherits public SceneGraphNode
+Inherits public [SceneGraphNode](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/SceneGraphNode)
 
 ###Syntax###
     class GameNode
@@ -15,7 +15,7 @@ Inherits public SceneGraphNode
 ###Properties###
 | Access | Name | Description |
 |:------------- |:--------------|:-------|
-| Private | children | Vector of pointers to SceneGraphNodes. |
+| Private | children | Vector of pointers to [SceneGraphNodes](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/SceneGraphNode). |
 | Private | gdi | Pointer to GraphicsDeviceInterface. |
 | Private | transform | Pointer to Transform object. |
 
@@ -23,9 +23,9 @@ Inherits public SceneGraphNode
 | Access | Name | Description |
 |:------------- |:--------------|:------------|
 | Public | addChild(SceneGraphNode* child) | Adds child to the children vector. |
-| Public | render() | Render's the object the SceneGraphNode represents. |
+| Public | render() | Render's the object the [SceneGraphNode](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/SceneGraphNode) represents. |
 | Public | setGraphicsDeviceInterface(GraphicsDeviceInterface*) | Sets the gdi pointer to a GraphicsDeviceInterface. |
-| Public | update(D3DXMATRIX* otherTransform) | Updates the SceneGraphNode's Transform by applying the passed in transformation matrix |
+| Public | update(D3DXMATRIX* otherTransform) | Updates the [SceneGraphNode's](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/SceneGraphNode) Transform by applying the passed in transformation matrix |
 
 ###Remarks###
 None.
