@@ -21,7 +21,7 @@ Inherits public [SceneGraphNode](https://github.com/TheGameDevelopmentClub/EmawE
 
 ###Methods###
 | Access | Name | Description |
-|:------------- |:--------------|:------------|
+|:------------- |:--------------|:-----------------------|
 | Public | addChild(SceneGraphNode* child) | Adds child to the children vector. |
 | Public | render() | Render's the object the [SceneGraphNode](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/SceneGraphNode) represents. |
 | Public | setGraphicsDeviceInterface(GraphicsDeviceInterface*) | Sets the gdi pointer to a GraphicsDeviceInterface. |
