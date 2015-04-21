@@ -14,6 +14,14 @@ This wiki will contain documentation of our project and will be expanded through
 
 ***
 
+###Technology and Tools###
+C++
+Visual Studio
+DirectX11
+Fmod
+
+***
+
 ###Editors###
 Formatting for new pages can be copied from [this sample page](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Samplepage).  
 Make sure each table is **sorted alphabetically by name**.
