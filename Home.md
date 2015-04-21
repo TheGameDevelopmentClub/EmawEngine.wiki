@@ -15,10 +15,10 @@ This wiki will contain documentation of our project and will be expanded through
 ***
 
 ###Technology and Tools###
-C++
-Visual Studio
-DirectX11
-Fmod
+* C++
+* Visual Studio
+* DirectX11
+* Fmod
 
 ***
 
