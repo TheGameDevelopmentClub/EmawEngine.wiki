@@ -12,6 +12,8 @@ This wiki will contain documentation of our project and will be expanded through
 [Low-Level Renderer](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Low-Level-Renderer)  
 [Resources](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Resources)  
 
+***
+
 ###Editors###
 Formatting for new pages can be copied from [this sample page](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Samplepage).  
 Make sure each table is **sorted alphabetically by name**.
