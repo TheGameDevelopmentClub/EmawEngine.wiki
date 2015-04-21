@@ -1,7 +1,7 @@
-MathCore defines constants for Pi and Epsilon and a Random Float function
+MathCore defines constants for Pi and Epsilon and a Random Float function.  Is not an object
 
 ###Syntax###
-    class MathCore
+    #include "MathCore.h"
 
 ###Properties###
 | Access | Name | Description |  
@@ -19,7 +19,7 @@ MathCore defines constants for Pi and Epsilon and a Random Float function
 ###Remarks###
 This class is simply meant to streamline the use of PI and EPSILON and contains an easy to use RandomFloat functions.  
 
-See also:
+See also:  
 [Math](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Math)  
 [Types](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Types)  
 [Vector2](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Vector2)  
