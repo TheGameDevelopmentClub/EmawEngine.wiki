@@ -13,15 +13,15 @@ None
 | Access | Name | Description |
 |:------------- |:--------------|:-------|
 | Protected | children | Vector of pointers to SceneGraphNodes. |
-| Protected | transform | Pointer to Transform object. |
 | Protected | gdi | Pointer to GraphicsDeviceInterface. |
+| Protected | transform | Pointer to Transform object. |
 
 ###Methods###
 | Access | Name | Description |
 |:------------- |:--------------|:------------|
-| Abstract Public | update(D3DXMATRIX*) | Updates the SceneGraphNode's Transform by applying the passed in transformation matrix |
 | Abstract Public | render() | Render's the object the SceneGraphNode represents. |
 | Abstract Public | setGraphicsDeviceInterface(GraphicsDeviceInterface*) | Sets the gdi pointer to a GraphicsDeviceInterface. |
+| Abstract Public | update(D3DXMATRIX*) | Updates the SceneGraphNode's Transform by applying the passed in transformation matrix |
 
 ###Remarks###
 None.
