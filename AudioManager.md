@@ -3,7 +3,7 @@ Resource manager for the the audio library. It loads and stores all the audio fi
 ###Properties###
 | Type | Name | Description |
 |:------------- |:--------------|:-------|
-| map<string, string> | filenames |  |
+| map\<string, string\> | filenames |  |
 | map<string, Sound*> | sounds |  |
 | FMOD::System* | soundSystem |  |
 
