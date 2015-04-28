@@ -7,7 +7,7 @@ SoundSource represent any object in the game world that can play the sound. It k
 | Public | ~SoundSource | Default destructor |
 
 ###Properties###
-| Access | Name | Description |
+| Type | Name | Description |
 |:------------- |:--------------|:-------|
 | TDSFX* | sound | sound effect of the source of sound |
 | FMOD::Channel* | channel | 3D channel for playing the sound |
