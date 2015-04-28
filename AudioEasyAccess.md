@@ -4,3 +4,12 @@ AudioEasyAccess is a singleton that provides easy access to the features of the 
 | Access | Name | Description |
 |:------------- |:--------------|:-------|
 | Public | getInstance() | Returns a pointer to the singleton instance |
+
+###Methods###
+| Access | Name | Description |
+|:------------- |:--------------|:-------|
+| Public |  |  |
+| Public |  |  |
+| Public |  |  |
+| Public |  |  |
+| Public |  |  |
