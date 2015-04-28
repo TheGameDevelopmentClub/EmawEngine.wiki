@@ -9,11 +9,11 @@ AudioEasyAccess is a singleton that provides easy access to the features of the 
 | Access | Name | Description |
 |:------------- |:--------------|:-------|
 | Public | playMusic(name, filename) | Loads and plays the music |
-| Public | pauseMusic() | Pauses/unpauses music |
-| Public | muteMusic() | Mutes/unmutes music |
-| Public | stopMusic() | Stops music |
-| Public | musicVolumeUp() | Turns volume up for music |
-| Public | musicVolumeDown() | Turns volume down for music |
+| Public | pauseMusic() | Pauses/unpauses the music |
+| Public | muteMusic() | Mutes/unmutes the music |
+| Public | stopMusic() | Stops the music |
+| Public | musicVolumeUp() | Turns volume up for the music |
+| Public | musicVolumeDown() | Turns volume down for the music |
 | Public | playSFX(name, filename) | Loads and plays the sound effect |
 | Public | muteSFX() | Mutes/unmutes sound effects |
 | Public | SFXVolumeUp() | Turns volume up for sound effects |
