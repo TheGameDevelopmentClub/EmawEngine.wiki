@@ -1,4 +1,4 @@
-Resources contains all of the classes whose functionality pertains to the loading, unloading, and managing of outside resources.  
+Networking is tuned specifically for the Space FPS game, and is built in the popular Server-Client architecture.
 
 [ClientGame](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/ClientGame)   
 [ClientNetwork](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/ClientNetwork)   
