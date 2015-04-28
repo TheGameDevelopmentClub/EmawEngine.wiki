@@ -8,14 +8,14 @@ AudioEasyAccess is a singleton that provides easy access to the features of the 
 ###Methods###
 | Access | Name | Description |
 |:------------- |:--------------|:-------|
-| Public | playMusic(string name, string filename) |  |
-| Public | pauseMusic() |  |
-| Public | muteMusic() |  |
-| Public | stopMusic() |  |
-| Public | musicVolumeUp() |  |
-| Public | musicVolumeDown() |  |
-| Public | playSFX(string name, string filename) |  |
-| Public | muteSFX() |  |
-| Public | SFXVolumeUp() |  |
-| Public | SFXVolumeDown() |  |
-| Public | getSoundSource(string name, string filename, float x, float y, float z) |  |
+| Public | playMusic(name, filename) | Loads and plays the music |
+| Public | pauseMusic() | Pauses/unpauses music |
+| Public | muteMusic() | Mutes/unmutes music |
+| Public | stopMusic() | Stops music |
+| Public | musicVolumeUp() | Turns volume up for music |
+| Public | musicVolumeDown() | Turns volume down for music |
+| Public | playSFX(name, filename) | Loads and plays the sound effect |
+| Public | muteSFX() | Mutes/unmutes sound effects |
+| Public | SFXVolumeUp() | Turns volume up for sound effects |
+| Public | SFXVolumeDown() | Turns volume down for sound effects |
+| Public | getSoundSource(name, filename, x, y, z) | Loads a new [sound source](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/SoundSource) |
