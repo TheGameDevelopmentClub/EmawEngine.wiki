@@ -8,8 +8,14 @@ AudioEasyAccess is a singleton that provides easy access to the features of the 
 ###Methods###
 | Access | Name | Description |
 |:------------- |:--------------|:-------|
-| Public |  |  |
-| Public |  |  |
-| Public |  |  |
-| Public |  |  |
-| Public |  |  |
+| Public | playMusic(string name, string filename) |  |
+| Public | pauseMusic() |  |
+| Public | muteMusic() |  |
+| Public | stopMusic() |  |
+| Public | musicVolumeUp() |  |
+| Public | musicVolumeDown() |  |
+| Public | playSFX(string name, string filename) |  |
+| Public | muteSFX() |  |
+| Public | SFXVolumeUp() |  |
+| Public | SFXVolumeDown() |  |
+| Public | getSoundSource(string name, string filename, float x, float y, float z) |  |
