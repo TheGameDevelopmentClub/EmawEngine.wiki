@@ -10,6 +10,7 @@ This wiki will contain documentation of our project and will be expanded through
 [Graphics](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Graphics)  
 [Human Interface Devices](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Human-Interface-Devices)  
 [Low-Level Renderer](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Low-Level-Renderer)  
+[Networking](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Networking)  
 [Resources](https://github.com/TheGameDevelopmentClub/EmawEngine/wiki/Resources)  
 
 ***
