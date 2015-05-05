@@ -12,7 +12,7 @@ Resources contains all of the classes whose functionality pertains to the loadin
 
 ###Supported file formats:###
 Model:
-* .fbx
+* .obj
 
 Sound:   
 * .wav
