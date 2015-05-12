@@ -11,7 +11,7 @@ Brief description of the class.
 
 ###Properties###
 | Access | Type | Name | Description |
-|:------------- |:--------------|:-------|
+|:------------- |:-------|:--------------|:-------|
 | Private | int | height | vertical height of game window in pixels |
 | Private Static Const | int[] | hResolution | holds heights of supported resolutions |
 | Global | enum | RES | enum holding names for supported resolutions |
@@ -22,7 +22,7 @@ Brief description of the class.
 
 ###Methods###
 | Access | Return Type | Name | Description |
-|:------------- |:--------------|:-------|
+|:------------- |:-------|:--------------|:-------|
 | private | void | forceSize(RES resolution) | changes the object's fields when needed |
 | public | int | getHeight() | getter function for the window height in pixels |
 | public | RES | getResolution() | getter function for the window resolution in terms of enum RES |
